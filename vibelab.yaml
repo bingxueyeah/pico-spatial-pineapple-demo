@@ -1,0 +1,38 @@
+# PICO VibeLab US draft. Runtime publishing media is kept in local assets/.
+app:
+  id: "7719434089987702797"
+  name: "Pineapple"
+  slogan: "A little tropical joy in your space."
+  description: "Explore an original three-dimensional pineapple in PICO Shared Space. A golden fruit with diamond-shaped rind details and a green leaf crown is paired with a floating label reading pineapple. Move and resize the volumetric window using the system controls, and view the fruit from different angles."
+  tags: [ "vibelab_server_vibe_app_tag_media_entertainment" ]
+  category: "application"
+  icon: "assets/icon.jpg"
+  landscape: "assets/landscape.png"
+  detail_images:
+    - "assets/detail-1.png"
+    - "assets/detail-2.png"
+    - "assets/detail-3.png"
+    - "assets/detail-4.png"
+    - "assets/detail-5.png"
+  videos:
+    - file: "assets/demo.mp4"
+      cover: "assets/demo-cover.png"
+
+version:
+  name: "V1.0.0"
+  notes: "- Added an original 3D pineapple with detailed rind and curved leaves.
+
+    - Added a floating pineapple label.
+
+    - Added an original layered application icon.
+
+    - Added a movable and resizable Shared Space volumetric window."
+
+build:
+  repo_url: "https://github.com/bingxueyeah/pico-spatial-pineapple-demo"
+  repo_visibility: "public"
+  tech_stack: "android_spatial"
+  ai_tool: "Trae"
+  ai_model: "GPT-6"
+  features: [ "none" ]
+  teammates: []
